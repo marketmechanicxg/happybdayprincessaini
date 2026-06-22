@@ -31,11 +31,11 @@ const RECIPIENT_NAME = "Nuraini";           // ← GANTI NAMA
    Lalu ganti judul dan nama artis di bawah ini.                  */
 const MUSIC_TRACKS = [
   {
-    title:  "Hold Me Tight",             // ← GANTI JUDUL LAGU
-    artist: "Skyline",                   // ← GANTI NAMA ARTIS
+    title:  "Mesra-Mesraannya Kecil-Kecilan Dulu",             // ← GANTI JUDUL LAGU
+    artist: "Sal Priadi",                   // ← GANTI NAMA ARTIS
     src:    "assets/music/song1.mp3",    //   (nama file mp3 — jangan diubah kecuali nama filenya beda)
     cover:  "assets/music/song1.jpeg",   //   (nama file cover — jangan diubah kecuali nama filenya beda)
-    startTime: 50,                           // ← MULAI DARI DETIK KE BERAPA
+    startTime: 0,                           // ← MULAI DARI DETIK KE BERAPA
   },
 ];
 
